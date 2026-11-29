@@ -199,3 +199,4 @@ telnet <SERVER_IPv6> <PORT>
 
 See `references/tcpdump-ipv6-syntax.md` for quick reference on IPv6 tcpdump filter syntax.
 See `references/ipv6-service-binding.md` for common server software IPv6 binding configuration.
+See `references/ipv6-tls-intermittent-timeout.md` for diagnosing "TCP connects but TLS handshake intermittently times out on IPv6" (decision tree, differential diagnosis, PMTUD vs conntrack vs security device).

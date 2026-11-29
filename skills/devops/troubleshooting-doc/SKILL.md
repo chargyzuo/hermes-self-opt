@@ -17,6 +17,7 @@ metadata:
 
 - 用户完成一个完整的排查流程后要求"总结/写文档"
 - 用户要求"生成排查文档/troubleshooting 文档"
+- 用户提供飞书群 `chat_id`（oc_xxx）并要求从群聊记录中撰写排障文档
 - 调试过程涉及多个步骤（3+ 工具调用）且需要归档
 - 用户报告 ping 目标为 198.18.0.x 或 DNS 服务器为 198.18.0.2 时，先参考 `references/mihomo-clash-fakeip-diagnostic.md`（Mihomo/Clash Meta Fake-IP 劫持快速诊断）
 
@@ -118,6 +119,15 @@ metadata:
 
 如果存在多个方案，用列表区分并注明推荐方案。
 
+**⚠️ 泛洪类故障的方案铁律：**
+
+> **限速（CoPP / policer / storm-control）不能作为推荐解法。** 限速 = 废包和合法包共享一个 policer → 只要废包量 > 合法包量，合法包在统计上必然被丢 → 没解决问题。正确方向是**分离**：
+> - 知道故障设备的**源 MAC** → 入口 MAC ACL Drop（在流量进交换机之前拦截）
+> - 知道流量**类型**（如 IPv6 well-known 组播的 MAC） → L2 Black Hole（静态 MAC 指向死口）
+> - 两者都不知道 → 拆 VLAN / 升级硬件（治本）
+
+参考：`skill_view(name="troubleshooting-doc", file_path="references/flooding-solution-pattern.md")`
+
 ```
 ### 方案一：xxx（推荐）
 
@@ -156,12 +166,18 @@ metadata:
 
 以下场景请改用 `write-troubleshooting-note` skill（更轻量的模板）：
 - **客户端/软件类问题**：macOS、Node.js、VPN 客户端、浏览器等非网络基础设施故障
-- **来源为飞书聊天记录**：从合并转发消息或群聊中提取排障过程
 - **问题未解决**：只有排查链没有最终方案的情况
 
 ```
 skill_view(name="write-troubleshooting-note")
 ```
+
+### 飞书群聊来源的排障文档
+
+从飞书群聊（incident war room）提取排障过程的完整工作流见：
+`skill_view(name="troubleshooting-doc", file_path="references/feishu-incident-sourcing.md")`
+
+核心步骤：拉取消息 → 分页翻到事件起点 → 下载所有图片 → 构建时间线 → 按本 skill 模板撰写。图片使用 Obsidian `![[]]` 语法嵌入。
 
 ## 进阶：YAML 知识蒸馏管线
 
@@ -185,12 +201,15 @@ skill_view(name="write-troubleshooting-note")
 - 编造命令输出或数据 — 所有输出必须来自实际工具执行
 - 使用模糊表述如"可能"、"大概" — 结论必须明确
 - 在文档中插入角色扮演或元指令
+- **将限速类方案（CoPP / policer / storm-control）作为泛洪故障的推荐解法** — 参见 §6 方案铁律
+- **将独立问题混在一起归因** — 例如看到 DHCP 占 5% CPU 同时 ICMP 在 CPU Defend 中丢包，就推断「DHCP 导致 ICMP 丢」。CPU Defend 表中每个 packet-type 有独立 CAR 通道，互不构成因果。永远分别排查。
 
 ### 必须
 - 每一条发现对应一条工具执行结果
 - 对比基线时有表格
 - 引用内部文档时标注来源
 - 文档写入 Obsidian Vault/Troubleshooting/
+- **泛洪故障的方案优先考虑「分离」而非「限速」：** 源 MAC ACL → L2 Black Hole → 拆 VLAN → 升级硬件
 
 ### 格式规范
 - 代码块用 ` ``` ` 包裹，标注语言（`bash`/`text`/`config`）

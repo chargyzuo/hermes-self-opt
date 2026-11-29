@@ -30,13 +30,13 @@
     "created_at": "2026-06-27T08:21:30.056316+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-30T00:46:22.208761+00:00",
-    "last_used_at": "2026-06-30T22:58:25.892522+00:00",
-    "last_viewed_at": "2026-06-28T23:29:42.607463+00:00",
+    "last_used_at": "2026-06-30T23:05:03.933216+00:00",
+    "last_viewed_at": "2026-06-30T23:05:03.930079+00:00",
     "patch_count": 138,
     "pinned": false,
     "state": "active",
-    "use_count": 79,
-    "view_count": 74
+    "use_count": 80,
+    "view_count": 75
   },
   "airtable": {
     "archived_at": null,
@@ -47,7 +47,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -99,7 +99,7 @@
     "last_viewed_at": "2026-06-26T16:10:20.507692+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 2,
     "view_count": 2
   },
@@ -112,7 +112,7 @@
     "last_viewed_at": "2026-06-25T11:47:27.817808+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -125,7 +125,7 @@
     "last_viewed_at": "2026-06-22T09:17:33.972396+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 2,
     "view_count": 2
   },
@@ -134,13 +134,13 @@
     "created_at": "2026-06-26T11:42:33.836993+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-26T12:59:15.580777+00:00",
-    "last_used_at": "2026-06-28T16:50:59.352856+00:00",
-    "last_viewed_at": "2026-06-28T16:50:59.350662+00:00",
+    "last_used_at": "2026-07-05T09:14:54.222325+00:00",
+    "last_viewed_at": "2026-07-05T09:14:54.216982+00:00",
     "patch_count": 4,
     "pinned": true,
     "state": "active",
-    "use_count": 3,
-    "view_count": 3
+    "use_count": 4,
+    "view_count": 4
   },
   "arxiv": {
     "archived_at": null,
@@ -151,7 +151,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -164,7 +164,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -177,7 +177,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -190,7 +190,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -216,7 +216,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -229,7 +229,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -255,7 +255,7 @@
     "last_viewed_at": "2026-06-27T06:59:10.887154+00:00",
     "patch_count": 6,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 6,
     "view_count": 6
   },
@@ -268,7 +268,7 @@
     "last_viewed_at": "2026-06-26T15:33:25.541437+00:00",
     "patch_count": 6,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 2,
     "view_count": 2
   },
@@ -281,7 +281,7 @@
     "last_viewed_at": "2026-06-26T15:51:32.494321+00:00",
     "patch_count": 5,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -294,7 +294,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -307,7 +307,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -320,7 +320,7 @@
     "last_viewed_at": "2026-06-25T11:47:32.144350+00:00",
     "patch_count": 3,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 6,
     "view_count": 6
   },
@@ -333,7 +333,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -346,7 +346,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -359,7 +359,20 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
+    "use_count": 0,
+    "view_count": 0
+  },
+  "computer-use": {
+    "archived_at": null,
+    "created_at": "2026-07-03T22:05:37.135177+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "pinned": false,
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -388,6 +401,19 @@
     "state": "active",
     "use_count": 0,
     "view_count": 0
+  },
+  "custom-mcp-server": {
+    "archived_at": null,
+    "created_at": "2026-07-06T05:20:53.638274+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-06T05:27:16.119561+00:00",
+    "last_used_at": "2026-07-06T06:30:06.905949+00:00",
+    "last_viewed_at": "2026-07-06T06:30:06.903119+00:00",
+    "patch_count": 2,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 5,
+    "view_count": 5
   },
   "custom-provider-model-management": {
     "archived_at": null,
@@ -424,7 +450,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -437,7 +463,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -463,7 +489,7 @@
     "last_viewed_at": "2026-06-26T06:24:10.872408+00:00",
     "patch_count": 11,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 9,
     "view_count": 9
   },
@@ -476,7 +502,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -489,7 +515,7 @@
     "last_viewed_at": "2026-06-26T19:14:15.544023+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 3,
     "view_count": 3
   },
@@ -497,14 +523,14 @@
     "archived_at": null,
     "created_at": "2026-06-18T12:10:34.515623+00:00",
     "created_by": "agent",
-    "last_patched_at": "2026-06-26T11:43:15.834482+00:00",
-    "last_used_at": "2026-06-26T09:48:21.755948+00:00",
-    "last_viewed_at": "2026-06-26T09:48:21.754240+00:00",
-    "patch_count": 27,
+    "last_patched_at": "2026-07-06T23:09:14.354240+00:00",
+    "last_used_at": "2026-07-06T23:14:27.324960+00:00",
+    "last_viewed_at": "2026-07-06T23:14:27.318016+00:00",
+    "patch_count": 30,
     "pinned": false,
-    "state": "active",
-    "use_count": 26,
-    "view_count": 26
+    "state": "stale",
+    "use_count": 29,
+    "view_count": 29
   },
   "feishu-profile-api-research": {
     "archived_at": null,
@@ -541,7 +567,7 @@
     "last_viewed_at": "2026-06-25T11:47:27.807917+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -554,7 +580,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -567,7 +593,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -580,7 +606,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -589,13 +615,26 @@
     "created_at": "2026-06-18T11:41:06.822662+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-25T11:50:42.364826+00:00",
-    "last_used_at": "2026-06-30T21:00:23.705077+00:00",
-    "last_viewed_at": "2026-06-30T02:36:32.464253+00:00",
+    "last_used_at": "2026-07-06T12:17:44.339052+00:00",
+    "last_viewed_at": "2026-07-06T12:17:44.335480+00:00",
     "patch_count": 3,
     "pinned": false,
-    "state": "active",
-    "use_count": 64,
-    "view_count": 47
+    "state": "stale",
+    "use_count": 82,
+    "view_count": 65
+  },
+  "hermes-cron": {
+    "archived_at": null,
+    "created_at": "2026-07-03T21:41:40.406660+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-03T21:41:56.223342+00:00",
+    "last_used_at": "2026-07-03T21:42:13.504688+00:00",
+    "last_viewed_at": "2026-07-03T21:42:13.502040+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 2,
+    "view_count": 2
   },
   "hermes-dashboard-launch": {
     "archived_at": null,
@@ -632,7 +671,7 @@
     "last_viewed_at": null,
     "patch_count": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -641,13 +680,26 @@
     "created_at": "2026-06-29T22:25:52.089898+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-30T02:53:38.339079+00:00",
-    "last_used_at": "2026-06-30T02:53:20.768924+00:00",
-    "last_viewed_at": "2026-06-30T02:53:20.765963+00:00",
+    "last_used_at": "2026-07-02T20:35:17.863815+00:00",
+    "last_viewed_at": "2026-07-02T20:35:17.861998+00:00",
     "patch_count": 11,
     "pinned": false,
-    "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "state": "stale",
+    "use_count": 9,
+    "view_count": 9
+  },
+  "hermes-skill-lifecycle": {
+    "archived_at": null,
+    "created_at": "2026-07-01T23:46:28.762097+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-02T20:51:47.293779+00:00",
+    "last_used_at": "2026-07-02T20:50:45.221439+00:00",
+    "last_viewed_at": "2026-07-02T20:50:45.219310+00:00",
+    "patch_count": 9,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 4,
+    "view_count": 4
   },
   "himalaya": {
     "archived_at": null,
@@ -658,7 +710,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -680,13 +732,26 @@
     "created_at": "2026-06-23T12:31:59.257560+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-25T12:54:31.279643+00:00",
-    "last_used_at": "2026-06-28T18:01:10.822773+00:00",
-    "last_viewed_at": "2026-06-28T18:01:10.819391+00:00",
+    "last_used_at": "2026-07-07T04:07:05.626066+00:00",
+    "last_viewed_at": "2026-07-07T04:07:05.623004+00:00",
     "patch_count": 35,
     "pinned": true,
     "state": "active",
-    "use_count": 32,
-    "view_count": 32
+    "use_count": 39,
+    "view_count": 39
+  },
+  "huawei-vxlan-troubleshooting": {
+    "archived_at": null,
+    "created_at": "2026-07-05T05:39:46.232485+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-05T05:40:47.733829+00:00",
+    "last_used_at": "2026-07-05T05:44:13.188957+00:00",
+    "last_viewed_at": "2026-07-05T05:44:13.186475+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 1,
+    "view_count": 1
   },
   "huggingface-hub": {
     "archived_at": null,
@@ -697,7 +762,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -710,9 +775,22 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
+  },
+  "image-ocr": {
+    "archived_at": null,
+    "created_at": "2026-07-07T00:43:50.654713+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-07-07T00:44:01.165369+00:00",
+    "last_used_at": "2026-07-07T00:43:50.656979+00:00",
+    "last_viewed_at": "2026-07-07T00:43:50.654738+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "active",
+    "use_count": 1,
+    "view_count": 1
   },
   "imessage": {
     "archived_at": null,
@@ -723,7 +801,7 @@
     "last_viewed_at": "2026-06-26T07:31:12.138282+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -736,7 +814,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -797,13 +875,13 @@
     "created_at": "2026-06-24T08:30:22.609224+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-27T11:02:00.621388+00:00",
-    "last_used_at": "2026-06-30T21:39:24.982434+00:00",
-    "last_viewed_at": "2026-06-30T21:39:24.980076+00:00",
+    "last_used_at": "2026-07-07T05:49:36.348183+00:00",
+    "last_viewed_at": "2026-07-07T05:49:36.344272+00:00",
     "patch_count": 10,
     "pinned": false,
     "state": "active",
-    "use_count": 22,
-    "view_count": 22
+    "use_count": 26,
+    "view_count": 26
   },
   "lark-drive": {
     "archived_at": null,
@@ -822,14 +900,14 @@
     "archived_at": null,
     "created_at": "2026-06-26T14:58:15.781598+00:00",
     "created_by": null,
-    "last_patched_at": null,
-    "last_used_at": "2026-06-30T17:53:33.422326+00:00",
-    "last_viewed_at": "2026-06-30T17:53:33.419952+00:00",
-    "patch_count": 0,
+    "last_patched_at": "2026-07-07T00:43:29.547157+00:00",
+    "last_used_at": "2026-07-07T02:32:59.976440+00:00",
+    "last_viewed_at": "2026-07-07T02:32:59.973570+00:00",
+    "patch_count": 1,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 11,
+    "view_count": 11
   },
   "lark-openapi-explorer": {
     "archived_at": null,
@@ -849,13 +927,13 @@
     "created_at": "2026-06-25T18:11:43.723436+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-25T18:43:17.356611+00:00",
-    "last_used_at": "2026-06-30T21:34:03.785889+00:00",
-    "last_viewed_at": "2026-06-30T21:34:03.781638+00:00",
+    "last_used_at": "2026-07-07T02:15:34.112900+00:00",
+    "last_viewed_at": "2026-07-07T02:15:34.110106+00:00",
     "patch_count": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 9,
-    "view_count": 9
+    "use_count": 10,
+    "view_count": 10
   },
   "lark-wiki": {
     "archived_at": null,
@@ -879,7 +957,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -892,7 +970,7 @@
     "last_viewed_at": null,
     "patch_count": 2,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -905,7 +983,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -927,13 +1005,26 @@
     "created_at": "2026-06-23T14:02:53.717825+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-29T20:38:55.869095+00:00",
-    "last_used_at": "2026-06-29T20:37:57.117124+00:00",
-    "last_viewed_at": "2026-06-29T20:37:57.112512+00:00",
+    "last_used_at": "2026-07-03T01:13:12.502295+00:00",
+    "last_viewed_at": "2026-07-03T01:13:12.498561+00:00",
     "patch_count": 8,
     "pinned": false,
-    "state": "active",
-    "use_count": 4,
-    "view_count": 4
+    "state": "stale",
+    "use_count": 5,
+    "view_count": 5
+  },
+  "macos-vpn-dns-architecture": {
+    "archived_at": null,
+    "created_at": "2026-07-02T23:20:54.473718+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-02T23:21:10.090011+00:00",
+    "last_used_at": "2026-07-02T23:21:12.724289+00:00",
+    "last_viewed_at": "2026-07-02T23:21:12.720421+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 1,
+    "view_count": 1
   },
   "manim-video": {
     "archived_at": null,
@@ -944,7 +1035,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -957,7 +1048,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -965,14 +1056,14 @@
     "archived_at": null,
     "created_at": "2026-06-26T07:35:34.554523+00:00",
     "created_by": "agent",
-    "last_patched_at": "2026-06-26T07:52:59.276786+00:00",
-    "last_used_at": "2026-06-26T07:52:48.074479+00:00",
-    "last_viewed_at": "2026-06-26T07:52:48.070580+00:00",
-    "patch_count": 2,
+    "last_patched_at": "2026-07-03T23:11:09.045821+00:00",
+    "last_used_at": "2026-07-06T05:16:39.082575+00:00",
+    "last_viewed_at": "2026-07-06T05:16:39.077295+00:00",
+    "patch_count": 11,
     "pinned": false,
-    "state": "active",
-    "use_count": 2,
-    "view_count": 2
+    "state": "stale",
+    "use_count": 20,
+    "view_count": 20
   },
   "mihomo-fake-ip-dns-hijack-troubleshoot": {
     "archived_at": null,
@@ -996,7 +1087,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1009,7 +1100,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1022,7 +1113,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1030,14 +1121,27 @@
     "archived_at": null,
     "created_at": "2026-06-24T20:11:02.655328+00:00",
     "created_by": null,
-    "last_patched_at": "2026-06-26T13:13:57.349402+00:00",
-    "last_used_at": "2026-06-26T13:13:59.392262+00:00",
-    "last_viewed_at": "2026-06-26T13:13:59.389910+00:00",
-    "patch_count": 6,
+    "last_patched_at": "2026-07-07T05:51:50.525540+00:00",
+    "last_used_at": "2026-07-07T05:51:53.832663+00:00",
+    "last_viewed_at": "2026-07-07T05:51:53.829852+00:00",
+    "patch_count": 25,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 31,
+    "view_count": 31
+  },
+  "network-device-reboot-diagnostics": {
+    "archived_at": null,
+    "created_at": "2026-07-02T19:37:38.186542+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-07-02T19:37:52.128761+00:00",
+    "last_used_at": "2026-07-02T20:07:37.056633+00:00",
+    "last_viewed_at": "2026-07-02T20:07:37.053440+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 4,
+    "view_count": 4
   },
   "node-inspect-debugger": {
     "archived_at": null,
@@ -1048,7 +1152,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1061,7 +1165,7 @@
     "last_viewed_at": "2026-06-26T14:54:21.189495+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -1070,13 +1174,13 @@
     "created_at": "2026-06-18T11:41:06.894304+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-25T06:59:07.054343+00:00",
-    "last_used_at": "2026-06-30T11:06:45.707775+00:00",
-    "last_viewed_at": "2026-06-30T11:06:45.703531+00:00",
+    "last_used_at": "2026-09-01T19:00:23.538600+00:00",
+    "last_viewed_at": "2026-07-03T21:42:23.934329+00:00",
     "patch_count": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 12,
-    "view_count": 12
+    "use_count": 77,
+    "view_count": 14
   },
   "obsidian-configuration": {
     "archived_at": null,
@@ -1087,7 +1191,7 @@
     "last_viewed_at": null,
     "patch_count": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1096,13 +1200,13 @@
     "created_at": "2026-06-18T11:41:06.898285+00:00",
     "created_by": null,
     "last_patched_at": null,
-    "last_used_at": "2026-06-26T15:33:23.079808+00:00",
-    "last_viewed_at": "2026-06-26T15:33:23.076608+00:00",
+    "last_used_at": "2026-07-07T02:33:32.951745+00:00",
+    "last_viewed_at": "2026-07-07T02:33:32.948721+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
-    "use_count": 1,
-    "view_count": 1
+    "state": "stale",
+    "use_count": 3,
+    "view_count": 3
   },
   "opencode": {
     "archived_at": null,
@@ -1113,7 +1217,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1126,7 +1230,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1139,7 +1243,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1161,13 +1265,26 @@
     "created_at": "2026-06-19T10:31:26.254313+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-06-19T10:32:01.400987+00:00",
-    "last_used_at": "2026-06-25T11:47:32.162755+00:00",
-    "last_viewed_at": "2026-06-25T11:47:32.152403+00:00",
+    "last_used_at": "2026-07-06T06:40:35.230678+00:00",
+    "last_viewed_at": "2026-07-06T06:40:35.225487+00:00",
     "patch_count": 1,
     "pinned": false,
-    "state": "active",
-    "use_count": 1,
-    "view_count": 1
+    "state": "stale",
+    "use_count": 3,
+    "view_count": 3
+  },
+  "petdex": {
+    "archived_at": null,
+    "created_at": "2026-07-03T22:05:37.142999+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "pinned": false,
+    "state": "stale",
+    "use_count": 0,
+    "view_count": 0
   },
   "plan": {
     "archived_at": null,
@@ -1191,7 +1308,7 @@
     "last_viewed_at": "2026-06-26T15:39:28.893813+00:00",
     "patch_count": 2,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 6,
     "view_count": 6
   },
@@ -1204,7 +1321,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1230,7 +1347,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1243,7 +1360,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1256,7 +1373,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1269,7 +1386,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1295,7 +1412,7 @@
     "last_viewed_at": "2026-06-25T11:47:32.156578+00:00",
     "patch_count": 2,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 2,
     "view_count": 2
   },
@@ -1308,7 +1425,7 @@
     "last_viewed_at": "2026-06-27T17:25:16.646770+00:00",
     "patch_count": 4,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -1321,7 +1438,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1347,7 +1464,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1368,27 +1485,27 @@
     "archived_at": null,
     "created_at": "2026-06-28T08:10:02.632189+00:00",
     "created_by": null,
-    "last_patched_at": "2026-06-30T00:46:05.538733+00:00",
-    "last_used_at": "2026-06-30T22:58:26.178353+00:00",
-    "last_viewed_at": "2026-06-30T00:46:27.276727+00:00",
-    "patch_count": 12,
+    "last_patched_at": "2026-06-30T23:04:50.145481+00:00",
+    "last_used_at": "2026-06-30T23:05:08.800236+00:00",
+    "last_viewed_at": "2026-06-30T23:05:08.797143+00:00",
+    "patch_count": 18,
     "pinned": false,
     "state": "active",
-    "use_count": 11,
-    "view_count": 6
+    "use_count": 14,
+    "view_count": 9
   },
   "self-opt-event-log": {
     "archived_at": null,
     "created_at": "2026-06-28T07:57:30.120772+00:00",
     "created_by": null,
-    "last_patched_at": "2026-06-28T22:39:57.572504+00:00",
-    "last_used_at": "2026-06-30T22:58:26.059913+00:00",
-    "last_viewed_at": "2026-06-28T22:37:58.854302+00:00",
-    "patch_count": 7,
+    "last_patched_at": "2026-06-30T23:04:57.336151+00:00",
+    "last_used_at": "2026-06-30T23:05:12.727609+00:00",
+    "last_viewed_at": "2026-06-30T23:05:12.723460+00:00",
+    "patch_count": 8,
     "pinned": false,
     "state": "active",
-    "use_count": 10,
-    "view_count": 5
+    "use_count": 12,
+    "view_count": 7
   },
   "serving-llms-vllm": {
     "archived_at": null,
@@ -1399,7 +1516,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1412,7 +1529,7 @@
     "last_viewed_at": "2026-06-25T11:51:10.775475+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -1425,7 +1542,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1438,7 +1555,7 @@
     "last_viewed_at": "2026-06-26T20:43:44.595382+00:00",
     "patch_count": 17,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 13,
     "view_count": 13
   },
@@ -1451,7 +1568,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1464,7 +1581,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1477,7 +1594,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1525,26 +1642,26 @@
     "created_at": "2026-06-18T11:41:06.970741+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-26T07:09:54.702586+00:00",
-    "last_used_at": "2026-06-26T17:12:27.118088+00:00",
-    "last_viewed_at": "2026-06-26T17:12:27.115533+00:00",
+    "last_used_at": "2026-07-07T07:38:18.032348+00:00",
+    "last_viewed_at": "2026-07-07T07:38:18.030242+00:00",
     "patch_count": 2,
     "pinned": false,
-    "state": "active",
-    "use_count": 7,
-    "view_count": 7
+    "state": "stale",
+    "use_count": 10,
+    "view_count": 10
   },
   "tcp-connectivity-troubleshooting": {
     "archived_at": null,
     "created_at": "2026-06-29T23:52:44.724268+00:00",
     "created_by": "agent",
-    "last_patched_at": "2026-06-30T00:23:58.230697+00:00",
-    "last_used_at": "2026-06-30T00:23:35.561998+00:00",
-    "last_viewed_at": "2026-06-30T00:23:35.559400+00:00",
-    "patch_count": 5,
+    "last_patched_at": "2026-07-07T02:31:14.197949+00:00",
+    "last_used_at": "2026-07-07T02:30:39.467817+00:00",
+    "last_viewed_at": "2026-07-07T02:30:39.462193+00:00",
+    "patch_count": 7,
     "pinned": false,
-    "state": "active",
-    "use_count": 1,
-    "view_count": 1
+    "state": "stale",
+    "use_count": 4,
+    "view_count": 4
   },
   "teams-meeting-pipeline": {
     "archived_at": null,
@@ -1555,7 +1672,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1568,7 +1685,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1581,7 +1698,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1589,14 +1706,14 @@
     "archived_at": null,
     "created_at": "2026-06-25T07:44:16.029094+00:00",
     "created_by": null,
-    "last_patched_at": "2026-06-28T18:47:01.876556+00:00",
-    "last_used_at": "2026-06-30T00:27:50.173875+00:00",
-    "last_viewed_at": "2026-06-30T00:27:50.171968+00:00",
-    "patch_count": 10,
+    "last_patched_at": "2026-07-07T07:40:03.728055+00:00",
+    "last_used_at": "2026-07-07T07:39:38.700679+00:00",
+    "last_viewed_at": "2026-07-07T07:39:38.697027+00:00",
+    "patch_count": 21,
     "pinned": false,
     "state": "active",
-    "use_count": 13,
-    "view_count": 13
+    "use_count": 20,
+    "view_count": 20
   },
   "trusted-project-support": {
     "archived_at": null,
@@ -1607,7 +1724,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1659,7 +1776,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1685,7 +1802,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1698,7 +1815,7 @@
     "last_viewed_at": "2026-06-26T15:23:15.579263+00:00",
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 1,
     "view_count": 1
   },
@@ -1711,7 +1828,7 @@
     "last_viewed_at": null,
     "patch_count": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },

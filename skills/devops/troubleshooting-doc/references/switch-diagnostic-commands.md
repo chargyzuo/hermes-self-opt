@@ -11,6 +11,15 @@
 
 ## Cisco IOS-XE
 
+### CPU 与 Control Plane
+```bash
+show processes cpu sorted                    # CPU 利用率（含进程明细）
+show processes cpu history                   # CPU 历史
+show platform hardware fed switch active qos queue stats internal cpu policer   # CPU Policer 队列统计
+show ip traffic | begin ICMP                 # ICMP 分类统计
+show platform software fed switch active punt cpuq rates   # CPU Punt 速率
+```
+
 ### 电源
 ```
 show environment power       # 电源模块状态（最关键）
@@ -34,6 +43,15 @@ show platform software status control-processor brief  # 控制平面健康
 ```
 
 ## Huawei VRP
+
+### CPU 与 Control Plane
+```bash
+dis cpu-usage                                # CPU 利用率（含进程明细）
+dis cpu-defend statistics mcu                # CPU 防攻击统计 — Pass/Drop 计数 + 最近丢包时间
+dis cpu-defend policy default                # 查看默认防攻击策略
+dis icmp statistics                          # ICMP 分类统计（echo/redirect/unreachable/ttl-expired）
+dis dhcp statistics                          # DHCP 统计（Discovers/Requests/Acks/Naks 计数）
+```
 
 ### 电源
 ```

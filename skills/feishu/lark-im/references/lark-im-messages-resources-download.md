@@ -64,6 +64,9 @@ Different resource markers in message content correspond to different `file_key`
 | File | `file_xxx` | `file_xxx` | `file` |
 | Audio | `file_xxx` | `file_xxx` | `file` |
 | Video | `file_xxx` | `file_xxx` | `file` |
+| **Post (embedded image)** | `![Image](img_xxx)` inside post content | `img_xxx` | `image` |
+
+> **Post-embedded images:** Messages with `msg_type: "post"` may contain inline images using Markdown syntax `![Image](img_key)`. Extract the `img_key` from the post content and use the **same `message_id` as the post message** for `--message-id` — the image is stored as a resource on the post message, not a separate message.
 
 ## Usage Scenario
 

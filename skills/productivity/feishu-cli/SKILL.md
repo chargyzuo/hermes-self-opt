@@ -18,6 +18,7 @@ Install and configure `lark-cli` — the Feishu/Lark CLI for AI agents. Covers t
 - User shares a Feishu/Lark spreadsheet URL and needs data extracted
 - Reading schedule/roster sheets for personal automation (cron jobs, reminders)
 - Finding metadata or lookup tables within large multi-sheet workbooks
+- **Setting up Hermes Feishu bot — connecting a Feishu app as a Hermes gateway messaging platform** (plugin enablement, credential placement, restart-timing pitfalls) — see `skill_view(name="feishu-cli", file_path="references/hermes-gateway-integration.md")`
 
 ## Installation
 
@@ -223,6 +224,15 @@ AWDL interference), load `skill_view(name="feishu-cli",
 file_path="references/macos-wireless-roaming.md")` — it contains the full
 investigation pipeline: `show ap client trail-info` deauth decoding, AWDL
 detection/disable commands, and internal script URLs.
+
+## Hermes Gateway — Feishu Bot Setup
+
+For connecting a Feishu app to Hermes Agent's messaging gateway (enabling
+the bot to respond to @mentions and DMs), see
+`skill_view(name="feishu-cli", file_path="references/hermes-gateway-integration.md")`.
+Covers: plugin enablement, `.env` credential placement with critical
+restart-timing pitfall, `cli_`-prefix app discovery on the Open Platform,
+app-secret retrieval from keychain vs. web console, and troubleshooting.
 
 ## Reading shift schedules
 
